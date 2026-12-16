@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 750" width="650" height="750">
+<title>Сумма первых N чисел Фибоначчи</title>
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8Z" fill="#203954"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="325.0" y="41.480000000000004" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#142B42">Сумма первых N чисел Фибоначчи</text>
+<rect x="160.0" y="70.0" width="170" height="44" rx="22.0" fill="#deeee9" stroke="#203954" stroke-width="1.7"/>
+<text x="245" y="97.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#142B42">Начало</text>
+<polygon points="150.0,150.0 360.0,150.0 340.0,200.0 130.0,200.0" fill="#e6f2ff" stroke="#203954" stroke-width="1.7"/>
+<text x="245" y="180.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#142B42">Ввод N</text>
+<rect x="122.0" y="236.0" width="246" height="68" rx="0" fill="#f8fafc" stroke="#203954" stroke-width="1.7"/>
+<text x="245" y="265.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#142B42">a ← 1,  b ← 1</text>
+<text x="245" y="286.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#142B42">total ← 0,  i ← 0</text>
+<polygon points="245,348.0 353.0,402 245,456.0 137.0,402" fill="#fff1cf" stroke="#203954" stroke-width="1.7"/>
+<text x="245" y="407.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#142B42">i &lt; N?</text>
+<rect x="122.0" y="485.0" width="246" height="50" rx="0" fill="#f8fafc" stroke="#203954" stroke-width="1.7"/>
+<text x="245" y="515.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#142B42">total ← total + a</text>
+<rect x="122.0" y="575.0" width="246" height="50" rx="0" fill="#f8fafc" stroke="#203954" stroke-width="1.7"/>
+<text x="245" y="605.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#142B42">(a, b) ← (b, a + b)</text>
+<rect x="122.0" y="665.0" width="246" height="50" rx="0" fill="#f8fafc" stroke="#203954" stroke-width="1.7"/>
+<text x="245" y="695.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#142B42">i ← i + 1</text>
+<polyline fill="none" stroke="#203954" stroke-width="1.7" marker-end="url(#arrow)" points="245,114 245,150"/>
+<polyline fill="none" stroke="#203954" stroke-width="1.7" marker-end="url(#arrow)" points="245,200 245,236"/>
+<polyline fill="none" stroke="#203954" stroke-width="1.7" marker-end="url(#arrow)" points="245,304 245,348"/>
+<polyline fill="none" stroke="#203954" stroke-width="1.7" marker-end="url(#arrow)" points="245,456 245,485"/>
+<polyline fill="none" stroke="#203954" stroke-width="1.7" marker-end="url(#arrow)" points="245,535 245,575"/>
+<polyline fill="none" stroke="#203954" stroke-width="1.7" marker-end="url(#arrow)" points="245,625 245,665"/>
+<polyline fill="none" stroke="#203954" stroke-width="1.7" marker-end="url(#arrow)" points="122,690 48,690 48,326 245,326"/>
+<text x="274" y="475.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#142B42">Да</text>
+<text x="392" y="389.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#142B42">Нет</text>
+<polygon points="425.0,485.0 615.0,485.0 595.0,535.0 405.0,535.0" fill="#e6f2ff" stroke="#203954" stroke-width="1.7"/>
+<text x="510" y="515.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#142B42">Вывод total</text>
+<rect x="425.0" y="578.0" width="170" height="44" rx="22.0" fill="#deeee9" stroke="#203954" stroke-width="1.7"/>
+<text x="510" y="605.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#142B42">Конец</text>
+<polyline fill="none" stroke="#203954" stroke-width="1.7" marker-end="url(#arrow)" points="353,402 510,402 510,485"/>
+<polyline fill="none" stroke="#203954" stroke-width="1.7" marker-end="url(#arrow)" points="510,535 510,578"/>
+</svg>
